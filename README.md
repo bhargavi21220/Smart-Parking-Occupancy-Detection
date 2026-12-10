@@ -66,5 +66,88 @@ The CNN model consists of:
 7. Dropout Layer – 0.5.
 8. Output Layer – Sigmoid activation.
 
-**Model Configuration:**
-- Optimizer
+Model Configuration:
+
+Optimizer: Adam
+
+Loss Function: Binary Crossentropy
+
+Evaluation Metric: Accuracy
+
+Epochs: 5
+
+Batch Size: 32
+
+📊 Model Performance
+
+The trained CNN model achieved:
+
+Metric
+
+Result
+
+Test Accuracy
+
+96.19%
+
+Test Loss
+
+0.1009
+
+The model was evaluated using a separate test dataset.
+
+🌐 Streamlit Web Application
+
+The application provides:
+
+Parking image upload.
+
+Image preview.
+
+FREE / OCCUPIED classification.
+
+Prediction probability visualization.
+
+Interactive dashboard.
+
+🚀 How to Run the Project Locally
+
+1. Clone the repository
+
+git clone https://github.com/YOUR_USERNAME/Smart-Parking-Occupancy-Detection.git
+
+2. Navigate to the project folder
+
+cd Smart-Parking-Occupancy-Detection
+
+3. Create a virtual environment
+
+python -m venv .venv
+
+4. Activate the environment
+
+Windows:
+
+.venv\Scripts\activate
+
+5. Install dependencies
+
+pip install -r requirements.txt
+
+6. Run the Streamlit application
+
+python -m streamlit run app.py
+
+The application will open in your browser.
+
+📁 Project Structure
+
+Smart-Parking-Occupancy-Detection/
+│
+├── app.py
+├── parking_cnn_model.keras
+├── requirements.txt
+├── README.md
+└── .gitignore
+
+Technologies: Python | TensorFlow | CNN | Streamlit | Computer Vision
